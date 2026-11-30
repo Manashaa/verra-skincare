@@ -152,3 +152,41 @@ a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+.product-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.product-detail img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.bag-list {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.bag-item,
+.bag-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bag-item {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+@media (max-width: 720px) {
+  .product-detail {
+    grid-template-columns: 1fr;
+  }
+}
