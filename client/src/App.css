@@ -79,3 +79,70 @@
     aspect-ratio: 4 / 3;
   }
 }
+
+.site-header {
+  flex-wrap: wrap;
+}
+
+.site-header a,
+.primary {
+  text-decoration: none;
+}
+
+.wordmark,
+.site-nav a {
+  color: var(--text);
+}
+
+.site-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.site-nav [aria-current='page'] {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.primary {
+  display: inline-block;
+}
+
+.shop-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 72px) clamp(16px, 5vw, 72px);
+}
+
+.shop-page h1 {
+  margin: 0 0 24px;
+  font: 400 clamp(2.75rem, 6vw, 5rem) Georgia, serif;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.product-card h2 {
+  margin: 8px 0;
+  font: 400 1.6rem Georgia, serif;
+}
+
+.product-price {
+  margin-bottom: 0;
+  font-weight: 600;
+}
